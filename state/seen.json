@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T21:00:02+00:00",
+ "updated_at": "2026-11-29T01:42:23+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1344,7 +1344,8 @@
    "kandinskylab/Kandinsky-ImageSR-2.0",
    "tencent/Hy-Embodied-Apexio-1.0",
    "ai-sage/GigaChat4-708B-A41B",
-   "OpenUncensored/Inkling-2-Mini-Uncensored"
+   "OpenUncensored/Inkling-2-Mini-Uncensored",
+   "sand-ai/MAGI-2-preview"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -1484,7 +1485,11 @@
    "LMCache/LMCache@v0.5.9rc1-rocm-torch210",
    "LMCache/LMCache@v0.5.9rc1-rocm",
    "LMCache/LMCache@v0.5.9rc1-rbln",
-   "LMCache/LMCache@v0.5.9rc1"
+   "LMCache/LMCache@v0.5.9rc1",
+   "ollama/ollama@v0.40.19",
+   "microsoft/DeepSpeed@v0.20.2",
+   "LMCache/LMCache@v0.5.9rc2-xpu",
+   "LMCache/LMCache@v0.5.9rc2-rocm-torch210"
   ],
   "papers": [
    "arxiv:2610.04198",
@@ -4245,7 +4250,14 @@
    "https://www.aitimes.com/news/articleView.html?idxno=217868",
    "https://www.aitimes.com/news/articleView.html?idxno=217864",
    "https://www.aitimes.com/news/articleView.html?idxno=217847",
-   "https://www.aitimes.com/news/articleView.html?idxno=217858"
+   "https://www.aitimes.com/news/articleView.html?idxno=217858",
+   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+   "https://www.marktechpost.com/?p=84104",
+   "https://www.aitimes.com/news/articleView.html?idxno=217892",
+   "https://www.aitimes.com/news/articleView.html?idxno=217893",
+   "https://www.aitimes.com/news/articleView.html?idxno=217894"
   ],
   "providers": [
    "claude-sonnet-5-5",
