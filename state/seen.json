@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:42:23+00:00",
+ "updated_at": "2026-11-29T21:00:01+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -4257,7 +4257,10 @@
    "https://www.marktechpost.com/?p=84104",
    "https://www.aitimes.com/news/articleView.html?idxno=217892",
    "https://www.aitimes.com/news/articleView.html?idxno=217893",
-   "https://www.aitimes.com/news/articleView.html?idxno=217894"
+   "https://www.aitimes.com/news/articleView.html?idxno=217894",
+   "https://www.marktechpost.com/?p=84109",
+   "https://www.aitimes.com/news/articleView.html?idxno=217913",
+   "https://www.aitimes.com/news/articleView.html?idxno=217904"
   ],
   "providers": [
    "claude-sonnet-5-5",
