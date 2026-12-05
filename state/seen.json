@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:00:03+00:00",
+ "updated_at": "2026-12-05T21:00:02+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1423,7 +1423,23 @@
    "microsoft/Sico-GUI-0.8B",
    "black-forest-labs/flung-8b",
    "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-   "PaddlePaddle/PaddleOCR-VL-1.8"
+   "PaddlePaddle/PaddleOCR-VL-1.8",
+   "nvidia/failure-gen-yam-bimanual-inference",
+   "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "allenai/vernier",
+   "tencent/WeMM-Decision-4B",
+   "tencent/WeMM-Decision-9B",
+   "tencent/WeMM-Decision-35B-A3B",
+   "tencent/WeMM-Decision-27B",
+   "amazon/chronos-3-mini",
+   "amazon/chronos-3-small",
+   "amazon/chronos-3-large",
+   "amazon/chronos-3-base",
+   "amazon/chronos-3-tiny",
+   "strata-engine/Qwen4-35B-A3B-Strata",
+   "sliderforthewin/Looped-Qwen4-35B-A3B",
+   "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -1580,7 +1596,8 @@
    "ollama/ollama@v0.40.21",
    "ollama/ollama@v0.40.20",
    "flashinfer-ai/flashinfer@v0.7.6.post1",
-   "ai-dynamo/dynamo@v1.7.1"
+   "ai-dynamo/dynamo@v1.7.1",
+   "sgl-project/sglang@v1.0.0"
   ],
   "papers": [
    "arxiv:2610.04198",
@@ -3950,7 +3967,12 @@
    "arxiv:2612.04608",
    "arxiv:2612.05223",
    "arxiv:2612.05132",
-   "arxiv:2612.04824"
+   "arxiv:2612.04824",
+   "arxiv:2612.04657",
+   "arxiv:2612.06318",
+   "arxiv:2612.05810",
+   "arxiv:2611.38866",
+   "arxiv:2612.05654"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -4746,7 +4768,13 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218113",
    "https://www.aitimes.com/news/articleView.html?idxno=218116",
    "https://www.aitimes.com/news/articleView.html?idxno=218098",
-   "https://www.aitimes.com/news/articleView.html?idxno=218086"
+   "https://www.aitimes.com/news/articleView.html?idxno=218086",
+   "https://the-decoder.com/?p=43699",
+   "https://www.aitimes.com/news/articleView.html?idxno=218142",
+   "https://www.aitimes.com/news/articleView.html?idxno=218140",
+   "https://www.aitimes.com/news/articleView.html?idxno=218139",
+   "https://www.aitimes.com/news/articleView.html?idxno=218127",
+   "https://www.aitimes.com/news/articleView.html?idxno=218097"
   ],
   "providers": [
    "claude-sonnet-5-5",
