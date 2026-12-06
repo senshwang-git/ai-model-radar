@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T21:00:02+00:00",
+ "updated_at": "2026-12-06T21:00:02+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -3972,7 +3972,9 @@
    "arxiv:2612.06318",
    "arxiv:2612.05810",
    "arxiv:2611.38866",
-   "arxiv:2612.05654"
+   "arxiv:2612.05654",
+   "arxiv:2612.04874",
+   "arxiv:2612.04123"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -4774,7 +4776,16 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218140",
    "https://www.aitimes.com/news/articleView.html?idxno=218139",
    "https://www.aitimes.com/news/articleView.html?idxno=218127",
-   "https://www.aitimes.com/news/articleView.html?idxno=218097"
+   "https://www.aitimes.com/news/articleView.html?idxno=218097",
+   "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "https://www.marktechpost.com/?p=84185",
+   "https://www.aitimes.com/news/articleView.html?idxno=218150",
+   "https://www.aitimes.com/news/articleView.html?idxno=218153",
+   "https://www.aitimes.com/news/articleView.html?idxno=218155",
+   "https://www.aitimes.com/news/articleView.html?idxno=218162",
+   "https://www.aitimes.com/news/articleView.html?idxno=218157",
+   "https://www.aitimes.com/news/articleView.html?idxno=218152"
   ],
   "providers": [
    "claude-sonnet-5-5",
