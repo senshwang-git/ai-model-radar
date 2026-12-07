@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T21:00:02+00:00",
+ "updated_at": "2026-12-07T21:00:02+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1439,7 +1439,14 @@
    "amazon/chronos-3-tiny",
    "strata-engine/Qwen4-35B-A3B-Strata",
    "sliderforthewin/Looped-Qwen4-35B-A3B",
-   "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED"
+   "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+   "nvidia/Halos-Safety-Reasoner",
+   "CohereLabs/cohere-transcribe-2.0-nano-vllm",
+   "CohereLabs/cohere-transcribe-2.0-vllm",
+   "CohereLabs/cohere-transcribe-2.0-nano",
+   "CohereLabs/cohere-transcribe-2.0",
+   "inclusionAI/Ling-3.2-flash",
+   "SC117/Qwen4-35B-A3B-abliterated-Strata"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -1597,7 +1604,8 @@
    "ollama/ollama@v0.40.20",
    "flashinfer-ai/flashinfer@v0.7.6.post1",
    "ai-dynamo/dynamo@v1.7.1",
-   "sgl-project/sglang@v1.0.0"
+   "sgl-project/sglang@v1.0.0",
+   "huggingface/transformers@v5.27.0"
   ],
   "papers": [
    "arxiv:2610.04198",
@@ -3974,7 +3982,37 @@
    "arxiv:2611.38866",
    "arxiv:2612.05654",
    "arxiv:2612.04874",
-   "arxiv:2612.04123"
+   "arxiv:2612.04123",
+   "arxiv:2612.04464",
+   "arxiv:2612.07395",
+   "arxiv:2612.07890",
+   "arxiv:2611.35062",
+   "arxiv:2612.07628",
+   "arxiv:2612.03822",
+   "arxiv:2612.05783",
+   "arxiv:2612.06392",
+   "arxiv:2612.05000",
+   "arxiv:2612.07271",
+   "arxiv:2612.05284",
+   "arxiv:2611.40739",
+   "arxiv:2612.04855",
+   "arxiv:2612.07941",
+   "arxiv:2612.06851",
+   "arxiv:2612.06455",
+   "arxiv:2612.05699",
+   "arxiv:2611.38708",
+   "arxiv:2612.07771",
+   "arxiv:2612.07902",
+   "arxiv:2612.07778",
+   "arxiv:2612.07748",
+   "arxiv:2612.07680",
+   "arxiv:2612.07603",
+   "arxiv:2612.07388",
+   "arxiv:2612.07221",
+   "arxiv:2612.07005",
+   "arxiv:2612.07885",
+   "arxiv:2612.06802",
+   "arxiv:2612.07400"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -4785,7 +4823,18 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218155",
    "https://www.aitimes.com/news/articleView.html?idxno=218162",
    "https://www.aitimes.com/news/articleView.html?idxno=218157",
-   "https://www.aitimes.com/news/articleView.html?idxno=218152"
+   "https://www.aitimes.com/news/articleView.html?idxno=218152",
+   "https://the-decoder.com/?p=43830",
+   "https://techcrunch.com/?p=3195839",
+   "https://www.aitimes.com/news/articleView.html?idxno=218183",
+   "https://www.aitimes.com/news/articleView.html?idxno=218194",
+   "https://www.aitimes.com/news/articleView.html?idxno=218190",
+   "https://www.aitimes.com/news/articleView.html?idxno=218159",
+   "https://www.aitimes.com/news/articleView.html?idxno=218180",
+   "https://www.aitimes.com/news/articleView.html?idxno=218171",
+   "https://www.aitimes.com/news/articleView.html?idxno=218169",
+   "https://www.aitimes.com/news/articleView.html?idxno=218166",
+   "https://www.aitimes.com/news/articleView.html?idxno=218174"
   ],
   "providers": [
    "claude-sonnet-5-5",
