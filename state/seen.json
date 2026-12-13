@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:00:01+00:00",
+ "updated_at": "2026-12-13T21:00:02+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1485,7 +1485,11 @@
    "ukisai/Swift-Qwen4-35B-A3B",
    "facebook/universal-brain-base",
    "thinkingmachines/Inkling-2-Mini-Base",
-   "weightspacelabs/theta-3B"
+   "weightspacelabs/theta-3B",
+   "BILGEM-AI/Bilge-9B-base",
+   "SteelmanLabs/Dexter-1-0.8B",
+   "facebook/grog3d",
+   "Cloudflare/clef-2"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -4293,7 +4297,9 @@
    "arxiv:2612.16928",
    "arxiv:2611.38678",
    "arxiv:2611.40627",
-   "arxiv:2612.14607"
+   "arxiv:2612.14607",
+   "arxiv:2612.15683",
+   "arxiv:2612.16851"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -5188,7 +5194,20 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218376",
    "https://www.aitimes.com/news/articleView.html?idxno=218374",
    "https://www.aitimes.com/news/articleView.html?idxno=218367",
-   "https://www.aitimes.com/news/articleView.html?idxno=218365"
+   "https://www.aitimes.com/news/articleView.html?idxno=218365",
+   "https://www.marktechpost.com/?p=84266",
+   "https://www.marktechpost.com/?p=84248",
+   "https://www.marktechpost.com/?p=84245",
+   "https://www.marktechpost.com/?p=84242",
+   "https://www.aitimes.com/news/articleView.html?idxno=218392",
+   "https://www.aitimes.com/news/articleView.html?idxno=218391",
+   "https://www.aitimes.com/news/articleView.html?idxno=218388",
+   "https://www.aitimes.com/news/articleView.html?idxno=218389",
+   "https://www.aitimes.com/news/articleView.html?idxno=218390",
+   "https://www.aitimes.com/news/articleView.html?idxno=218386",
+   "https://www.aitimes.com/news/articleView.html?idxno=218387",
+   "https://www.aitimes.com/news/articleView.html?idxno=218381",
+   "https://www.aitimes.com/news/articleView.html?idxno=218380"
   ],
   "providers": [
    "claude-sonnet-5-5",
