@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:36:33+00:00",
+ "updated_at": "2026-12-20T21:00:01+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1529,7 +1529,9 @@
    "meta-models/Muse-Glimmer-1.5-30B",
    "allenai/Olmo-Research-Preview-72B-A4B-Base",
    "GeneralReasoning/Relic-Y2K-20B-Chat",
-   "naklecha/caramel-2"
+   "naklecha/caramel-2",
+   "inclusionAI/GroovaScore",
+   "jesdga/Mistral-5-Nano-Basalt"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -4590,7 +4592,9 @@
    "arxiv:2612.27534",
    "arxiv:2612.27311",
    "arxiv:2612.28290",
-   "arxiv:2612.29253"
+   "arxiv:2612.29253",
+   "arxiv:2612.29393",
+   "arxiv:2612.17885"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -5580,7 +5584,14 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218637",
    "https://www.aitimes.com/news/articleView.html?idxno=218635",
    "https://www.aitimes.com/news/articleView.html?idxno=218634",
-   "https://www.aitimes.com/news/articleView.html?idxno=218633"
+   "https://www.aitimes.com/news/articleView.html?idxno=218633",
+   "https://the-decoder.com/?p=44479",
+   "https://www.marktechpost.com/?p=84391",
+   "https://www.aitimes.com/news/articleView.html?idxno=218661",
+   "https://www.aitimes.com/news/articleView.html?idxno=218658",
+   "https://www.aitimes.com/news/articleView.html?idxno=218657",
+   "https://www.aitimes.com/news/articleView.html?idxno=218653",
+   "https://www.aitimes.com/news/articleView.html?idxno=218655"
   ],
   "providers": [
    "claude-sonnet-5-5",
