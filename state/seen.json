@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:00:01+00:00",
+ "updated_at": "2026-12-21T21:00:04+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1531,7 +1531,10 @@
    "GeneralReasoning/Relic-Y2K-20B-Chat",
    "naklecha/caramel-2",
    "inclusionAI/GroovaScore",
-   "jesdga/Mistral-5-Nano-Basalt"
+   "jesdga/Mistral-5-Nano-Basalt",
+   "inclusionAI/finerich_27B",
+   "inclusionAI/finerich_8B",
+   "inclusionAI/finerich_4B"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -4594,7 +4597,37 @@
    "arxiv:2612.28290",
    "arxiv:2612.29253",
    "arxiv:2612.29393",
-   "arxiv:2612.17885"
+   "arxiv:2612.17885",
+   "arxiv:2612.12272",
+   "arxiv:2612.31363",
+   "arxiv:2612.10994",
+   "arxiv:2612.19990",
+   "arxiv:2612.28863",
+   "arxiv:2612.29491",
+   "arxiv:2612.31262",
+   "arxiv:2612.30758",
+   "arxiv:2612.28879",
+   "arxiv:2612.30448",
+   "arxiv:2612.11317",
+   "arxiv:2612.20556",
+   "arxiv:2612.27680",
+   "arxiv:2612.29739",
+   "arxiv:2612.29727",
+   "arxiv:2612.31275",
+   "arxiv:2612.31111",
+   "arxiv:2612.31105",
+   "arxiv:2612.30841",
+   "arxiv:2612.30684",
+   "arxiv:2612.30452",
+   "arxiv:2612.30324",
+   "arxiv:2612.30315",
+   "arxiv:2612.30101",
+   "arxiv:2612.29939",
+   "arxiv:2612.29870",
+   "arxiv:2612.29803",
+   "arxiv:2612.29796",
+   "arxiv:2612.29567",
+   "arxiv:2612.31123"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -5591,7 +5624,15 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218658",
    "https://www.aitimes.com/news/articleView.html?idxno=218657",
    "https://www.aitimes.com/news/articleView.html?idxno=218653",
-   "https://www.aitimes.com/news/articleView.html?idxno=218655"
+   "https://www.aitimes.com/news/articleView.html?idxno=218655",
+   "https://the-decoder.com/?p=44543",
+   "https://www.marktechpost.com/?p=84402",
+   "https://techcrunch.com/?p=3201963",
+   "https://www.theverge.com/?p=1060317",
+   "https://www.aitimes.com/news/articleView.html?idxno=218721",
+   "https://www.aitimes.com/news/articleView.html?idxno=218722",
+   "https://www.aitimes.com/news/articleView.html?idxno=218715",
+   "https://www.aitimes.com/news/articleView.html?idxno=218693"
   ],
   "providers": [
    "claude-sonnet-5-5",
@@ -5607,7 +5648,9 @@
    "claude-opus-4-5-20251101",
    "claude-haiku-4-5-20251001",
    "claude-haiku-5-5",
-   "claude-fable-5-2"
+   "claude-fable-5-2",
+   "claude-sonnet-5-6",
+   "claude-opus-5-6"
   ]
  }
 }
