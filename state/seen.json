@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T21:00:02+00:00",
+ "updated_at": "2026-12-26T21:00:01+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1562,7 +1562,9 @@
    "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
    "inclusionAI/Ling-3.3-flash",
    "inclusionAI/Ling-3.3-flash-dspark",
-   "neuphonic/neutts-mini-1"
+   "neuphonic/neutts-mini-1",
+   "TelegramMessenger/TinyASR",
+   "Zyphra/ZONOS3-Small"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -4873,7 +4875,12 @@
    "arxiv:2612.40066",
    "arxiv:2612.39943",
    "arxiv:2612.40881",
-   "arxiv:2612.39965"
+   "arxiv:2612.39965",
+   "arxiv:2612.38130",
+   "arxiv:2612.41432",
+   "arxiv:2612.41332",
+   "arxiv:2612.40097",
+   "arxiv:2612.38982"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -5922,7 +5929,15 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218867",
    "https://www.aitimes.com/news/articleView.html?idxno=218864",
    "https://www.aitimes.com/news/articleView.html?idxno=218861",
-   "https://www.aitimes.com/news/articleView.html?idxno=218857"
+   "https://www.aitimes.com/news/articleView.html?idxno=218857",
+   "https://the-decoder.com/?p=44828",
+   "https://the-decoder.com/?p=44825",
+   "https://the-decoder.com/?p=44803",
+   "https://www.aitimes.com/news/articleView.html?idxno=218890",
+   "https://www.aitimes.com/news/articleView.html?idxno=218880",
+   "https://www.aitimes.com/news/articleView.html?idxno=218881",
+   "https://www.aitimes.com/news/articleView.html?idxno=218884",
+   "https://www.aitimes.com/news/articleView.html?idxno=218876"
   ],
   "providers": [
    "claude-sonnet-5-5",
