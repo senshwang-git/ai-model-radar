@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:00:01+00:00",
+ "updated_at": "2026-12-27T21:00:01+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1564,7 +1564,9 @@
    "inclusionAI/Ling-3.3-flash-dspark",
    "neuphonic/neutts-mini-1",
    "TelegramMessenger/TinyASR",
-   "Zyphra/ZONOS3-Small"
+   "Zyphra/ZONOS3-Small",
+   "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+   "Sauers/daughter-eim1"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -4880,7 +4882,9 @@
    "arxiv:2612.41432",
    "arxiv:2612.41332",
    "arxiv:2612.40097",
-   "arxiv:2612.38982"
+   "arxiv:2612.38982",
+   "arxiv:2612.39800",
+   "arxiv:2612.32047"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -5937,7 +5941,17 @@
    "https://www.aitimes.com/news/articleView.html?idxno=218880",
    "https://www.aitimes.com/news/articleView.html?idxno=218881",
    "https://www.aitimes.com/news/articleView.html?idxno=218884",
-   "https://www.aitimes.com/news/articleView.html?idxno=218876"
+   "https://www.aitimes.com/news/articleView.html?idxno=218876",
+   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "https://www.marktechpost.com/?p=84484",
+   "https://www.aitimes.com/news/articleView.html?idxno=218905",
+   "https://www.aitimes.com/news/articleView.html?idxno=218903",
+   "https://www.aitimes.com/news/articleView.html?idxno=218901",
+   "https://www.aitimes.com/news/articleView.html?idxno=218894",
+   "https://www.aitimes.com/news/articleView.html?idxno=218899",
+   "https://www.aitimes.com/news/articleView.html?idxno=218896",
+   "https://www.aitimes.com/news/articleView.html?idxno=218893"
   ],
   "providers": [
    "claude-sonnet-5-5",
