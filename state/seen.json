@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T21:00:01+00:00",
+ "updated_at": "2027-01-01T21:00:01+00:00",
  "buckets": [
   "github_releases/Dao-AILab/flash-attention",
   "github_releases/LMCache/LMCache",
@@ -1583,7 +1583,12 @@
    "facebook/stem-fission",
    "inclusionAI/LLaDA3.0-Live-GUFF",
    "inclusionAI/SingGuard-RSI-4B",
-   "vllm-sr/mobius-1-flash"
+   "vllm-sr/mobius-1-flash",
+   "nvidia/ASTER",
+   "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+   "riverai-org/River-1-Base",
+   "Agnes-AI/Agnes-3.1-Flash",
+   "Agnes-AI/Agnes-3.1-Pro"
   ],
   "github_releases": [
    "vllm-project/vllm@v0.31.0",
@@ -5078,7 +5083,36 @@
    "arxiv:2612.48458",
    "arxiv:2612.47987",
    "arxiv:2612.47942",
-   "arxiv:2612.47940"
+   "arxiv:2612.47940",
+   "arxiv:2612.51192",
+   "arxiv:2612.44359",
+   "arxiv:2612.47935",
+   "arxiv:2612.50527",
+   "arxiv:2612.51096",
+   "arxiv:2612.51084",
+   "arxiv:2612.50965",
+   "arxiv:2612.50820",
+   "arxiv:2612.50760",
+   "arxiv:2612.50393",
+   "arxiv:2612.50328",
+   "arxiv:2612.50015",
+   "arxiv:2612.50003",
+   "arxiv:2612.49951",
+   "arxiv:2612.49871",
+   "arxiv:2612.49813",
+   "arxiv:2612.49771",
+   "arxiv:2612.49614",
+   "arxiv:2612.49495",
+   "arxiv:2612.49167",
+   "arxiv:2612.50850",
+   "arxiv:2612.50342",
+   "arxiv:2612.50314",
+   "arxiv:2612.50232",
+   "arxiv:2612.50090",
+   "arxiv:2612.49994",
+   "arxiv:2612.50755",
+   "arxiv:2612.50728",
+   "arxiv:2612.50211"
   ],
   "news": [
    "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
@@ -6176,7 +6210,15 @@
    "https://www.aitimes.com/news/articleView.html?idxno=219065",
    "https://www.aitimes.com/news/articleView.html?idxno=219068",
    "https://www.aitimes.com/news/articleView.html?idxno=219067",
-   "https://www.aitimes.com/news/articleView.html?idxno=219037"
+   "https://www.aitimes.com/news/articleView.html?idxno=219037",
+   "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "https://the-decoder.com/?p=45087",
+   "https://www.aitimes.com/news/articleView.html?idxno=219102",
+   "https://www.aitimes.com/news/articleView.html?idxno=219087",
+   "https://www.aitimes.com/news/articleView.html?idxno=219089",
+   "https://www.aitimes.com/news/articleView.html?idxno=219053",
+   "https://www.aitimes.com/news/articleView.html?idxno=219081",
+   "https://www.aitimes.com/news/articleView.html?idxno=219079"
   ],
   "providers": [
    "claude-sonnet-5-5",
